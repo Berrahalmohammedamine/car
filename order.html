@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commander - CarroArt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>CarroArt</h1>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="gallery.html">Galerie de Voitures</a>
+        </nav>
+        <p>Cadres personnalisés pour voitures - Découvrez nos créations sur <a href="https://www.tiktok.com/@carroart.dz" target="_blank">TikTok @carroart.dz</a></p>
+    </header>
+
+    <main>
+        <h2>Formulaire de Commande</h2>
+        <form id="order-form">
+            <div class="form-group">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required>
+            </div>
+            <div class="form-group">
+                <label for="prenom">Prénom :</label>
+                <input type="text" id="prenom" name="prenom" required>
+            </div>
+            <div class="form-group">
+                <label for="telephone">Numéro de téléphone algérien :</label>
+                <input type="tel" id="telephone" name="telephone" pattern="^0[5-7][0-9]{8}$" required>
+            </div>
+            <div class="form-group">
+                <label for="wilaya">Wilaya :</label>
+                <select id="wilaya" name="wilaya" required>
+                    <option value="">Sélectionnez une wilaya</option>
+                    <option value="adrar">1-Adrar</option>
+                    <option value="chlef">2-chlef</option>
+                    <option value="laghouat">3-Laghouat</option>
+                    <option value="oum el bouaghi">4-oum el bouaghi</option>
+                    <option value="batna">5-batna</option>
+                    <option value="bejaia">6-bejaia</option>
+                    <option value="biskra">7-biskra</option>
+                    <option value="bechar">8-bechar</option>
+                    <option value="blida">9-blida</option>
+                    <option value="bouira">10-bouira</option>
+                    <option value="tamanrasset">11-tamanrasset</option>
+                    <option value="tebessa">12-tebessa</option>
+                    <option value="tlemcen">13-tlemcen</option>
+                    <option value="tiaret">14-tiaret</option>
+                    <option value="tizi ouzou">15-tizi ouzou</option>
+                    <option value="alger">16-Alger</option>
+                    <option value="djelfa">17-djelfa</option>
+                    <option value="jijel">18-jijel</option>
+                    <option value="setif">19-setif</option>
+                    <option value="saida">20-saida</option>
+                    <option value="skikda">21-skikda</option>
+                    <option value="sidi bel abbes">22-sidi bel abbes</option>
+                    <option value="annaba">23-annaba</option>
+                    <option value="guelma">24-guelma</option>
+                    <option value="constantine">25-constantine</option>
+                    <option value="medea">26-medea</option>
+                    <option value="mostaganem">27-mostaganem</option>
+                    <option value="m'sila">28-m'sila</option>
+                    <option value="mascara">29-mascara</option>
+                    <option value="ouargla">30-ouargla</option>
+                    <option value="oran">31-oran</option>
+                    <option value="el bayadh">32-el bayadh</option>
+                    <option value="illizi">33-illizi</option>
+                    <option value="bordj bou arreridj">34-bordj bou arreridj</option>
+                    <option value="boumerdes">35-boumerdes</option>
+                    <option value="el tarf">36-el tarf</option>
+                    <option value="tindouf">37-tindouf</option>
+                    <option value="tissemsilt">38-tissemsilt</option>
+                    <option value="el oued">39-Constantine</option>
+                    <option value="khenchela">40-khenchela</option>
+                    <option value="souk ahras">41-souk ahras</option>
+                    <option value="tipaza">42-tipaza</option>
+                    <option value="mila">43-mila</option>
+                    <option value="defla">44-defla</option>
+                    <option value="naama">45-naama</option>
+                    <option value="ain temouchent">46-ain temouchent</option>
+                    <option value="ghardaia">47-ghardaia</option>
+                    <option value="relizane">48-relizane</option>
+                    
+                    <!-- Ajoutez toutes les wilayas ici -->
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="livraison">Type de livraison :</label>
+                <select id="livraison" name="livraison" required>
+                    <option value="">Sélectionnez votre type de livraison</option>
+                    <option value="domicile">À domicile</option>
+                    <option value="bureau">Bureau Yalidine</option>
+                </select>
+            </div>
+            <button type="submit" class="submit-btn">Envoyer la commande</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; CarroArt.</p>
+    </footer>
+
+    <script>
+        document.getElementById('order-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Commande envoyée avec succès ! Nous vous contacterons bientôt.');
+            // Ici, vous pouvez ajouter du code pour envoyer les données à un serveur
+        });
+    </script>
+</body>
+</html>
